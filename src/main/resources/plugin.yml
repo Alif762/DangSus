@@ -1,0 +1,26 @@
+name: DangSus
+version: 1.0.0
+main: my.dangsus.DangSus
+api-version: "1.20"
+softdepend: [LuckPerms]
+commands:
+  dangsus:
+    description: Open the DangSus suspect list
+    usage: /dangsus [clear <player>|clearall|alerts|checks|test|reload]
+    aliases: [dsus]
+  tpsus:
+    description: Teleport to a suspected player
+    usage: /tpsus <player>
+permissions:
+  dangsus.use:
+    description: Open the menu and use /tpsus
+    default: op
+  dangsus.alert:
+    description: Receive suspect alerts
+    default: op
+  dangsus.admin:
+    description: Clear flags and reload
+    default: op
+  dangsus.bypass:
+    description: Never get flagged
+    default: false
